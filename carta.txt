@@ -2,7 +2,8 @@
 Línea 2: Espero que te encuentres bien.
 Línea 3: Hoy quiero contarte algo importante.
 Línea 4: Ha sido un día muy especial.
-
+Línea 5: Recordé momentos inolvidables.
+Línea 6: La vida nos enseña muchas cosas.
 
 
 
